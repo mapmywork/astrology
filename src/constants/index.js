@@ -1,12 +1,8 @@
 export const NAV_LINKS = [
   { label: "Home", href: "#hero" },
   { label: "Services", href: "#services" },
-  { label: "Problems Solved", href: "#problems" },
   { label: "Why Choose Us", href: "#why-choose" },
   { label: "About", href: "#about" },
-  { label: "Process", href: "#process" },
-  { label: "Testimonials", href: "#testimonials" },
-  { label: "FAQ", href: "#faq" },
   { label: "Contact", href: "#contact" }
 ];
 
@@ -15,84 +11,84 @@ export const SERVICES_LIST = [
     id: 1,
     title: "Love Marriage Guidance",
     description: "Overcome parental disapproval, inter-caste barriers, and relationship delays with powerful Vedic planetary alignments.",
-    icon: "HeartHandshake",
+    image: "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&q=80&w=800",
     badge: "Most Popular"
   },
   {
     id: 2,
     title: "Relationship Solutions",
     description: "Rebuild lost trust, heal misunderstandings, and attract true love back into your life with authentic mantra remedies.",
-    icon: "HeartPulse",
+    image: "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&q=80&w=800",
     badge: "High Success"
   },
   {
     id: 3,
     title: "Husband Wife Harmony",
     description: "Restore peace, resolve daily arguments, and strengthen the sacred bond of matrimony with Kundali compatibility fixes.",
-    icon: "Users2",
+    image: "https://images.unsplash.com/photo-1529156069898-49953eb1f5ce?auto=format&fit=crop&q=80&w=800",
     badge: "Recommended"
   },
   {
     id: 4,
     title: "Career Astrology",
     description: "Break through stagnation, job insecurity, and promotion delays by decoding your Dashas and 10th house alignments.",
-    icon: "Briefcase",
+    image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=800",
     badge: null
   },
   {
     id: 5,
     title: "Business Astrology",
     description: "Turn continuous losses into profit. Get auspicious timing (Muhurat), gemstone guidance, and planetary remedies.",
-    icon: "TrendingUp",
+    image: "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&q=80&w=800",
     badge: null
   },
   {
     id: 6,
     title: "Kundali Matching",
     description: "In-depth Janam Kundali Guna Milan, Manglik Dosha analysis, and future life compatibility prediction for couples.",
-    icon: "Sparkles",
+    image: "https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&q=80&w=800",
     badge: null
   },
   {
     id: 7,
     title: "Horoscope Reading",
     description: "Comprehensive birth chart decoding to reveal your life purpose, upcoming planetary cycles, and hidden strengths.",
-    icon: "Compass",
+    image: "https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&q=80&w=800",
     badge: null
   },
   {
     id: 8,
     title: "Vastu Consultation",
     description: "Eliminate structural Vastu doshas and negative energy from your home or office without demolition.",
-    icon: "Home",
+    image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=800",
     badge: null
   },
   {
     id: 9,
     title: "Numerology",
     description: "Unlock the vibrational power of your birth date and name numbers to attract luck, abundance, and prosperity.",
-    icon: "Hash",
+    image: "https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&q=80&w=800",
     badge: null
   },
   {
     id: 10,
     title: "Gemstone Recommendation",
     description: "Ethical gemstone advice tailored to your exact ascendant and planetary needs to enhance luck and health.",
-    icon: "Gem",
+    image: "/images/gemstone.png",
     badge: null
   },
   {
     id: 11,
     title: "Family Peace",
     description: "Resolve chronic family disputes, ancestral tensions, and domestic unrest with calming Vedic peace rituals.",
-    icon: "ShieldAlert",
+    image: "https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&q=80&w=800",
     badge: null
   },
   {
     id: 12,
     title: "Online Consultation",
     description: "Connect via phone or video call from anywhere in the world for instant, confidential astrological guidance.",
-    icon: "Globe",
+    image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=800",
     badge: "24/7 Available"
   }
 ];

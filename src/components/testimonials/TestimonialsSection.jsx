@@ -22,32 +22,7 @@ const TestimonialsSection = () => {
           align="center"
         />
 
-        {/* Video Testimonial Placeholder Box */}
-        <div className="max-w-4xl mx-auto mb-16">
-          <div className="relative aspect-video rounded-3xl bg-[#111827] border border-white/10 overflow-hidden group cursor-pointer shadow-[0_20px_50px_rgba(0,0,0,0.8)]">
-            {/* Dark overlay */}
-            <div className="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors z-10"></div>
-            
-            {/* Mock Video Thumbnail Gradient */}
-            <div className="absolute inset-0 bg-gradient-to-tr from-[#312E81]/80 to-[#F5C84B]/20 mix-blend-overlay"></div>
-            
-            {/* Play Button */}
-            <div className="absolute inset-0 flex items-center justify-center z-20">
-              <div className="w-20 h-20 rounded-full bg-white/10 backdrop-blur-md border border-white/20 flex items-center justify-center group-hover:scale-110 group-hover:bg-[#F5C84B]/20 group-hover:border-[#F5C84B]/40 transition-all duration-300 shadow-[0_0_30px_rgba(245,200,75,0.3)]">
-                <PlayCircle className="w-10 h-10 text-white group-hover:text-[#F5C84B] transition-colors" />
-              </div>
-            </div>
 
-            {/* Video info overlay */}
-            <div className="absolute bottom-6 left-6 z-20">
-              <span className="px-3 py-1 rounded-full bg-[#22C55E]/20 border border-[#22C55E]/40 text-[#22C55E] text-xs font-bold uppercase tracking-wider mb-2 inline-block">
-                Verified Success Story
-              </span>
-              <h4 className="text-xl md:text-2xl font-bold font-cinzel text-white">How Astrologer Ravi Sharma Saved Our Marriage</h4>
-              <p className="text-gray-300 text-sm font-inter">Watch Anjali & Vikram's emotional journey to reconciliation.</p>
-            </div>
-          </div>
-        </div>
 
         {/* Text Testimonials Carousel using Swiper */}
         <div className="pb-12">
